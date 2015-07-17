@@ -1,6 +1,8 @@
-**PicoBlaze-Examples** `L_Examples` .... **TODO**
+**PoC-Examples** `L_Examples` .... **TODO**
 
 ## List of Example Designs:
 
- - [Atlys Reference Design](Atlys)
+ - [Fan Control](FanControl)
+	- for KC705 (Xilinx ISE project)
+	- for KC705 (Xilinx Vivado project)
 

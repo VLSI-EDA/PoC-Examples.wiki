@@ -21,7 +21,7 @@ To run PoC's automated testbenches or use the netlist compilaltion scripts of Po
 
 ### 3. Compiling shipped Xilinx IPCores (*.xco files) to netlists
 
-The PicoBlaze Library and the PoC Library are shipped with some pre-configured IPCores from Xilinx. These IPCores are shipped as \*.xco files and need to be compiled to netlists (\*.ngc files) and there auxillary
+The PoC-Library are shipped with some pre-configured IPCores from Xilinx. These IPCores are shipped as \*.xco files and need to be compiled to netlists (\*.ngc files) and there auxillary
 files (\*.ncf files; \*.vhdl files; ...). This can be done by invoking PoC's `Netlist.py` through one of the
 provided wrapper scripts: netlist.[sh|ps1].
 
@@ -32,12 +32,6 @@ Compiling needed IPCores from PoC for a KC705 board:
     foreach ($i in 1..15) {
       .\netlist.ps1 --coregen PoC.xil.ChipScopeICON_$i --board KC705
     }
-
-Compiling needed IPCores from L_PicoBlaze for a KC705 board:
-
-    cd ....
-    cd lib\L_PicoBlaze\netlist\<DeviceString>\
-    # TODO: write a script to regenerate all IP Cores
 
 
 ## See also

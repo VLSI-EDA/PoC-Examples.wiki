@@ -1,6 +1,6 @@
 #### Navigation
 
- - [The PicoBlaze-Examples](Home)
+ - [The PoC-Examples](Home)
  - [Dependencies](Requirements#dependencies)
  - [Requirements](Requirements#common-requirements)
  - [Download](Download)
@@ -16,10 +16,8 @@
 
 #### Examples:
 
- - [Atlys Reference Design](Atlys)
+ - [Fan Control](FanControl)
 
 Links:
 
- - [PicoBlaze-Library](https://github.com/Paebbels/PicoBlaze-Library)
  - [Pile of Cores (PoC)](https://github.com/VLSI-EDA/PoC)
- - [Open PicoBlaze Assembler](https://github.com/kevinpt/opbasm)

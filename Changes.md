@@ -1,4 +1,4 @@
-A complete list of changes can be seen in GitHub's [network view](https://github.com/Paebbels/PicoBlaze-Examples/network).
+A complete list of changes can be seen in GitHub's [network view](https://github.com/VLSI-EDA/PoC-Examples/network).
 
 ## Major Releases:
 
