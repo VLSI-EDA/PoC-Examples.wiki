@@ -2,7 +2,9 @@
 
 ## List of Example Designs:
 
- - [Fan Control](FanControl)
-	- for KC705 (Xilinx ISE project)
-	- for KC705 (Xilinx Vivado project)
+ - [PoC.io](PoC_io)
+	- [FanControl](FanControl)
+		- for ML605
+		- for KC705
+		- for VC707
 
