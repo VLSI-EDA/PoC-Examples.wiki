@@ -1,6 +1,6 @@
 #### Navigation
 
- - [The PoC-Examples](Home)
+ - [The PoC-Examples Collection](Home)
  - [Dependencies](Requirements#dependencies)
  - [Requirements](Requirements#common-requirements)
  - [Download](Download)
@@ -20,4 +20,4 @@
 
 Links:
 
- - [Pile of Cores (PoC)](https://github.com/VLSI-EDA/PoC)
+ - [The PoC-Library](https://github.com/VLSI-EDA/PoC)

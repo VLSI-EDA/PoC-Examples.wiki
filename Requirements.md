@@ -14,12 +14,10 @@
 
 ### Dependencies
 
-The PicoBlaze-Examples depends on:
+**The PicoBlaze-Examples Collection** depends on:
 
  - [**The PoC-Library**][poc], a platform independent HDL library,
- - [**The PicoBlaze-Library**][pb_lib], a platform independent library of PicoBlaze devices, and
- - the [**Open PicoBlaze Assembler**][opbasm], a free and freature rich assembler for the PicoBlaze
-processor.
+
 
 All dependencies are available as GitHub repositories and can be downloaded via by `git clone` command. Alternatively, zip-files are offered by GitHub to download the latest `master` branches.
 
@@ -28,17 +26,8 @@ All dependencies are available as GitHub repositories and can be downloaded via 
 
 [The PoC-Library][poc] is used for it's common VHDL packages to extend VHDL's `std` and `IEEE` packages with addition enums, records and functions. The PicoBlaze-Library uses PoC's generic modules like FIFOs, synchronizers and arithmetic units to wrap them into PicoBlaze device or PicoBlaze accelerators. It also uses PoC's I/O modules like the I²C, OneWire or MDIO controller.
 
-##### The PicoBlaze-Library (L_PicoBlaze)
-
-TODO
-
-##### Open PicoBlaze Assembler (opbasm)
-
-The [Open PicoBlaze Assembler][opbasm] is a free platform independent Assembler for the PicoBlaze processor. It offers several additional features compared to KCPSM6.exe.
 
  [poc]:      https://github.com/VLSI-EDA/PoC
- [pb_lib]:    https://github.com/Paebbels/PicoBlaze-Library
- [opbasm]:   https://github.com/kevinpt/opbasm
 
 
 ### Common Requirements:

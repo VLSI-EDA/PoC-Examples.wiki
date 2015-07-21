@@ -1,4 +1,4 @@
-**The PicoBlaze-Examples are licensed for free commercial and non-commercial use under the terms of the Apache 2.0 License.**
+**The PicoBlaze-Examples Collection is licensed for free commercial and non-commercial use under the terms of the Apache 2.0 License.**
 
 
 # Apache License
