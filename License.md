@@ -1,4 +1,4 @@
-**PoC-Examples is licensed for free commercial and non-commercial use under the terms of the Apache 2.0 License. This does not apply to third party libraries, shipped with PoC-Examples. These libraries have own copyrights and licenses, located in the respective library folder.**
+**The PoC-Examples Collection is licensed for free commercial and non-commercial use under the terms of the Apache 2.0 License. This does not apply to third party libraries, shipped with the example collection. These libraries have own copyrights and licenses, located in the respective library folder.**
 
 This is a local copy of the Apache 2.0 License.  
 The original can be obtained here: [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)

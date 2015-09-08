@@ -1,4 +1,9 @@
-**PoC-Examples** `L_Examples` .... **TODO**
+**The PoC-Examples Collection**
+
+
+Main repositories: [PoC-Library][poc_lib]
+
+ [poc_lib]:  https://github.com/VLSI-EDA/PoC
 
 ## List of Example Designs:
 
