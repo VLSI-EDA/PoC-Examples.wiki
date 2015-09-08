@@ -23,7 +23,7 @@ or simulation tool chains. See [Configuration][poc-wiki:configuration] for more 
 
 ```PowerShell
 cd <ProjectRoot>
-cd lib\PoC\
+cd lib\PoC
 .\poc.ps1 --configure
 ```
 
